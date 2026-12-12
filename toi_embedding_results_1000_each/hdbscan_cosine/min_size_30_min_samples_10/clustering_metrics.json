@@ -1,0 +1,98 @@
+{
+  "algorithm": "sklearn.cluster.HDBSCAN",
+  "metric": "cosine",
+  "min_cluster_size": 30,
+  "min_samples": 10,
+  "bert": {
+    "n_examples": 2000,
+    "n_clusters": 3,
+    "noise_count": 1765,
+    "noise_proportion": 0.8825,
+    "cluster_sizes": {
+      "0": 42,
+      "1": 132,
+      "2": 61
+    },
+    "noise_counts_by_source": {
+      "ViSoBERT": 922,
+      "VieBookRead": 843
+    },
+    "silhouette_cosine_non_noise": 0.3352188169956207,
+    "source_counts_by_cluster": {
+      "0": {
+        "total": 42,
+        "by_source": {
+          "ViSoBERT": 9,
+          "VieBookRead": 33
+        },
+        "proportion_by_source": {
+          "ViSoBERT": 0.21428571428571427,
+          "VieBookRead": 0.7857142857142857
+        }
+      },
+      "1": {
+        "total": 132,
+        "by_source": {
+          "ViSoBERT": 66,
+          "VieBookRead": 66
+        },
+        "proportion_by_source": {
+          "ViSoBERT": 0.5,
+          "VieBookRead": 0.5
+        }
+      },
+      "2": {
+        "total": 61,
+        "by_source": {
+          "ViSoBERT": 3,
+          "VieBookRead": 58
+        },
+        "proportion_by_source": {
+          "ViSoBERT": 0.04918032786885246,
+          "VieBookRead": 0.9508196721311475
+        }
+      }
+    },
+    "source_cluster_association_cramers_v": 0.41987282716301144
+  },
+  "bamibert": {
+    "n_examples": 2000,
+    "n_clusters": 2,
+    "noise_count": 100,
+    "noise_proportion": 0.05,
+    "cluster_sizes": {
+      "0": 1836,
+      "1": 64
+    },
+    "noise_counts_by_source": {
+      "ViSoBERT": 71,
+      "VieBookRead": 29
+    },
+    "silhouette_cosine_non_noise": 0.29816934466362,
+    "source_counts_by_cluster": {
+      "0": {
+        "total": 1836,
+        "by_source": {
+          "ViSoBERT": 870,
+          "VieBookRead": 966
+        },
+        "proportion_by_source": {
+          "ViSoBERT": 0.4738562091503268,
+          "VieBookRead": 0.5261437908496732
+        }
+      },
+      "1": {
+        "total": 64,
+        "by_source": {
+          "ViSoBERT": 59,
+          "VieBookRead": 5
+        },
+        "proportion_by_source": {
+          "ViSoBERT": 0.921875,
+          "VieBookRead": 0.078125
+        }
+      }
+    },
+    "source_cluster_association_cramers_v": 0.1616981618906542
+  }
+}

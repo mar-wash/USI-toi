@@ -75,6 +75,31 @@ association. A high association can mean clusters follow dataset differences,
 so inspect the source mixture along with the example contexts. Use `--base-dir`
 if the embeddings are in a different output directory.
 
+To compare average-linkage agglomerative clustering using cosine distance on
+the same saved vectors, run:
+
+```bash
+python scripts/cluster_saved_embeddings_cosine.py \
+  --base-dir "toi_embedding_results_1000_each" --cluster-counts 2 3 4 5 6 7 8
+```
+
+It reads root-level embeddings when present, or falls back to `seed_17/` and
+then `consensus_17_23_42/`. It writes each cluster-count run under
+`agglomerative_cosine/k_<count>/` and stores cosine silhouette scores and source
+breakdowns in `agglomerative_cosine/clustering_metrics.json`.
+
+To try HDBSCAN with cosine distance on the same saved vectors, run:
+
+```bash
+python scripts/cluster_saved_embeddings_hdbscan.py \
+  --base-dir "toi_embedding_results_1000_each"
+```
+
+The default `min_cluster_size` is 30 and `min_samples` is 10; adjust these to
+change how many examples HDBSCAN assigns to clusters versus noise. Results are
+saved separately under `hdbscan_cosine/`, including noise counts, source
+breakdowns, examples, plots, and a cosine silhouette score for non-noise points.
+
 ## Outputs
 
 The default output directory is `toi_embedding_results/`. For each model it

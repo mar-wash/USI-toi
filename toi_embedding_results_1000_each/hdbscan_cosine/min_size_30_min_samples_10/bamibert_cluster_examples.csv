@@ -1,0 +1,11 @@
+cluster,rank,cosine_distance_to_center,source,line_number,context
+0,1,0.109437,thaodd11/VieBookRead/final.zip:final/007/page_105.json#2,6226,"áp Bà và dẫn thơ của người xưa cùng người nay vịnh Hòn Chồng, tôi mới nhận ra được cái đẹp của Nha Trang. Giá tôi được đọc trước khi đi du lịch thì cái thú của tôi đã tăng lên gấp mấy!"
+0,2,0.110989,thaodd11/VieBookRead/final.zip:final/002/page_154.json#9,322,"Trong những cuộc đi thăm viếng các xưởng máy hay các nhà buôn, tôi thường được các ông chủ chỉ cho tôi xem"
+0,3,0.113540,SEACrowd/visobert/train,35501,trong khi mọi người ngưỡng mộ tình yêu của chúng thì tôi lại thấy ngưỡng mộ thằng nào quan sát chúng nó  năm :)
+0,4,0.115915,SEACrowd/visobert/train,7297,Cá nhân tôi không cảm được nhạc của cậu đụ má này. Nó thô tục và phản cảm vô cùng.
+0,5,0.117244,SEACrowd/visobert/train,29646,tôi muốn hỏi tại sao? tại sao? tại sao??? tại sao các bạn lại làm một game hay như vậy để những người đã có tí tủi như tôi cũng dành thời gian để chơi??? thật tiếc cho những ai vẫn còn mang tư duy cũ về game mà không tận hưởng những sáng tạo về công nghệ ntn... nhân đây tôi xin chú
+1,1,0.057802,SEACrowd/visobert/train,48649,tôi đã nhớ đến cô Nhậm Bình Sinh và quý ngài bủh bủh lmao của Uyển Thư
+1,2,0.059159,SEACrowd/visobert/train,43542,tôi nhớ ra chuyện quên chấm công khi tôi đang thiu thiu ngủ và nằm mơ thấy mình chấm công rồi 🙂
+1,3,0.061781,SEACrowd/visobert/train,32215,tôi không biết nói trường hợp này như thế nào nhưng ở đây khi tôi vừa nghe được 75% bài hát thì tự động ngắt tiếng mặc cho bài hát vẫn chạy (cụ thể là những bài đã
+1,4,0.063550,SEACrowd/visobert/train,29646,tôi muốn hỏi tại sao? tại sao? tại sao??? tại sao các bạn lại làm một game hay như vậy để những người đã có tí tủi như tôi cũng dành thời gian để chơi??? thật tiếc
+1,5,0.065468,SEACrowd/visobert/train,31915,"tôi cho  5star  vì game này rất hay. tôi có thể tập đàn , có thể giải trí và game này chơi cũng hay nên mong nhà sản xuất cho thêm nhiều game hay như thế này nữa n"

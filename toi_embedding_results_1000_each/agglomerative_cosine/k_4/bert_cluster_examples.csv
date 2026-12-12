@@ -1,0 +1,17 @@
+cluster,rank,cosine_distance_to_center,source,line_number,context
+0,1,0.110827,thaodd11/VieBookRead/final.zip:final/005/page_174.json#5,3215,"Hôm nay nói chuyện với các bạn, tôi không muốn đóng vai trò ông lão đầu bạc, tỏa ra một hào quang minh triết lõi đời. Xin các bạn cứ coi tôi như một bạn đồng môn, dĩ nhiên là lớn tuổi hơn các bạn"
+0,2,0.121095,SEACrowd/visobert/train,36096,"Hàng đóng gói rất đẹp, tôi không thể trông đợi gì hơn. Cảm ơn nhà cung cấp, nhà sản xuất, cảm ơn người bán hàng, cảm ơn sàn thương mại điện tử, cảm ơn người vận chuyển để tôi có cơ hội d"
+0,3,0.125556,thaodd11/VieBookRead/final.zip:final/007/page_124.json#2,6337,"chờn, nhấp nháy do người Mọi đốt rừng để làm rẫy, mà tôi tưởng đâu như một dạ hội của quần tiên: những lúc đó có vẻ huyền bí và thu hút tôi một cách lạ lùng."
+0,4,0.127591,SEACrowd/visobert/train,35562,"•	Sản phẩm rất xinh đẹp tuyệt vời, tôi không thể trông đợi gì hơn. Cảm ơn nhà cung cấp, nhà sản xuất, cảm ơn người bán hàng, cảm ơn sàn thương mại điện tử, cảm ơn người vận chuyển để tôi có cơ hội d"
+0,5,0.130136,SEACrowd/visobert/train,27193,Mong các chị e thông minh hạ phàm nhiều thêm để tôi có cơ hội làm simp 😌
+1,1,0.086780,SEACrowd/visobert/train,33194,Tôi luôn nghĩ là k để bm phải lo nghĩ về kinh tế là ổn rồi. Nhưng có lẽ tôi đã sai 😣
+1,2,0.087533,SEACrowd/visobert/train,11537,Tôi đã khóc khi đọc bài này các ông ạ. Lần đầu tiên có bài viết mà không hỏi chúng tôi nên làm thế nào? Nên xử lý ra sao? Đến một câu vote lọ vote chai cũng không 
+1,3,0.087870,thaodd11/VieBookRead/final.zip:final/006/page_105.json#5,3786,"ộc chiến đấu của chúng tôi. Từ ngày mai chúng tôi bắt đầu tuyệt thực. Em nào yếu quá mà xỉu thì chủng tôi khiêng lên đặt nằm trên boong tàu cho người Anh thấy. Tôi đâu có muốn dùng tới chiến thuật đau lòng đó. Các em đó là con cháu tôi, tôi đâu muốn cho chúng chết đói. Người ta thử cho chúng tôi khí giới để chiến đấu xem "
+1,4,0.088504,SEACrowd/visobert/train,21855,Tôi nghĩ nên cho b ấy  lời an ủi hơn là  lời rèm pha khi quá khứ đã qua. Thứ bồng bột cx do thiếu sự quản thúc và quan tâm. Rất mong bé cai xong hãy lm  ng tốt và 
+1,5,0.088781,thaodd11/VieBookRead/final.zip:final/006/page_3.json#3,5170,"Tôi dùng tiếng học ở đây theo cái nghĩa của Khổng Tử: trạch kỳ thiện giả, kỳ bất thiện giả. Vì Israël không phải luôn luôn làm cho thế giới cảm phục. Tôi không ưa "
+2,1,0.000000,SEACrowd/visobert/train,22712,Sau này về anh mà láo tới công chuyện với tôi🤣🤣
+3,1,0.065332,thaodd11/VieBookRead/final.zip:final/004/page_88.json#4,2677,CHUYỆN CÁ SẤU CỨU CHÚA TÔI NGUYỄN ÁNH ĐƯỢC PHONG CHỨC LANG LAI ĐẠI TƯỚNG QUÂN
+3,2,0.070410,SEACrowd/visobert/train,41403,"TÔI ĐÃ LIÊN HỆ TỔNG ĐÀI , CHỌN CÁCH GIAO HÀNG THÊM. KO ĐỂ Ý YÊU CẦU PHẢI CHỤP HÌNH ĐỂ LƯU."
+3,3,0.072308,SEACrowd/visobert/train,31591,"4. FAN LUÔN CÓ CUỘC SỐNG CỦA RIÊNG MÌNH, CHÚNG TÔI CÀY SỐ LIỆU CHO EM ẤY NHƯNG KHÔNG ĐỒNG NGHĨA VỨT BỎ BẢN THÂN."
+3,4,0.073867,SEACrowd/visobert/train,34531,TRƯỞNG THÀNH ĐỐI VỚI TÔI MÀ NÓI CHỈ MUỐN IM LẶNG.
+3,5,0.078453,SEACrowd/visobert/train,37232,"Sợ mấy cây trụ kia cây nào cũng còn thiếu vài cây sắt so với bảng vẽ nữa chứ nói tới chuyện bỏ thêm sắt CHÚNG TÔI CÒN CHƯA ĐỦ TIỀN TRẢ CHO NHÂN VIÊN (à nhầm) CÔNG NHÂN NỮA, THÌ LẤY SẮT ĐÂU RA MÀ BÙ :))"

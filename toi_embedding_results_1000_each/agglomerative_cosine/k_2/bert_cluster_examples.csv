@@ -1,0 +1,11 @@
+cluster,rank,cosine_distance_to_center,source,line_number,context
+0,1,0.063639,thaodd11/VieBookRead/final.zip:final/004/page_88.json#4,2677,CHUYỆN CÁ SẤU CỨU CHÚA TÔI NGUYỄN ÁNH ĐƯỢC PHONG CHỨC LANG LAI ĐẠI TƯỚNG QUÂN
+0,2,0.074047,SEACrowd/visobert/train,41403,"TÔI ĐÃ LIÊN HỆ TỔNG ĐÀI , CHỌN CÁCH GIAO HÀNG THÊM. KO ĐỂ Ý YÊU CẦU PHẢI CHỤP HÌNH ĐỂ LƯU."
+0,3,0.077554,SEACrowd/visobert/train,34531,TRƯỞNG THÀNH ĐỐI VỚI TÔI MÀ NÓI CHỈ MUỐN IM LẶNG.
+0,4,0.079386,SEACrowd/visobert/train,37232,"Sợ mấy cây trụ kia cây nào cũng còn thiếu vài cây sắt so với bảng vẽ nữa chứ nói tới chuyện bỏ thêm sắt CHÚNG TÔI CÒN CHƯA ĐỦ TIỀN TRẢ CHO NHÂN VIÊN (à nhầm) CÔNG NHÂN NỮA, THÌ LẤY SẮT ĐÂU RA MÀ BÙ :))"
+0,5,0.079417,SEACrowd/visobert/train,31591,"4. FAN LUÔN CÓ CUỘC SỐNG CỦA RIÊNG MÌNH, CHÚNG TÔI CÀY SỐ LIỆU CHO EM ẤY NHƯNG KHÔNG ĐỒNG NGHĨA VỨT BỎ BẢN THÂN."
+1,1,0.108642,thaodd11/VieBookRead/final.zip:final/005/page_174.json#5,3215,"Hôm nay nói chuyện với các bạn, tôi không muốn đóng vai trò ông lão đầu bạc, tỏa ra một hào quang minh triết lõi đời. Xin các bạn cứ coi tôi như một bạn đồng môn, dĩ nhiên là lớn tuổi hơn các bạn"
+1,2,0.122884,SEACrowd/visobert/train,36096,"Hàng đóng gói rất đẹp, tôi không thể trông đợi gì hơn. Cảm ơn nhà cung cấp, nhà sản xuất, cảm ơn người bán hàng, cảm ơn sàn thương mại điện tử, cảm ơn người vận chuyển để tôi có cơ hội d"
+1,3,0.126166,thaodd11/VieBookRead/final.zip:final/007/page_124.json#2,6337,"chờn, nhấp nháy do người Mọi đốt rừng để làm rẫy, mà tôi tưởng đâu như một dạ hội của quần tiên: những lúc đó có vẻ huyền bí và thu hút tôi một cách lạ lùng."
+1,4,0.127130,thaodd11/VieBookRead/final.zip:final/007/page_208.json#2,6929,"n trước ông lang còn bảo bệnh sẽ hết, mà bây giờ mình đã hóa ra con côi. Nếu rủi mẹ cũng lại đau nữa thì bốn anh em mình ...! Lần đó là lần đầu tiên trong đời, tôi cảm thấy thấm thía sự bất an toàn của kiếp người. Tôi chỉ lo thầm như vậy thôi, không dám thổ lộ ra với ai."
+1,5,0.129413,SEACrowd/visobert/train,12158,Ôi mẹ ơi Heuning Kai đáng tuổi cháu ổng luôn á. Dù có ủng hộ LGBT nhưng tôi không ủng hộ cái kiểu quấy rối tình dục mà bảo là dục vọng bình thường này 🙂. Tôi đọc tôi còn tức chứ fan nhóm chắc tức xN lần quá
